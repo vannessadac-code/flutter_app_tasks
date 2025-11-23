@@ -4,5 +4,6 @@ bool isValidEmail(String email) {
 }
 
 bool isValidPassword(String pwd) {
+  // comment
   return pwd.length >= 6;
 }
