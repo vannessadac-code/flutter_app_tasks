@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "830591599661",
+    "project_id": "tareaprogramacion-e67b6",
+    "storage_bucket": "tareaprogramacion-e67b6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:830591599661:android:2db34c5f2e9cc7c1b324a4",
+        "android_client_info": {
+          "package_name": "com.tareaprogramacion.miapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCyz2ZVVuotVJuVWpYxGGEd4YRC4r3uy6w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
